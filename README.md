@@ -4,7 +4,7 @@ Ten niche-targeted Fable 5 prompt-pack PDFs (one folder per audience) used as le
 
 ## Status
 
-Last reviewed: October 2026 · release v2026.10
+Last reviewed: November 2026 · release v2026.11
 
 ## Work with SkynetLabs
 

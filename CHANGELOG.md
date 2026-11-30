@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented in this file.
 
+## [2026.11] - 2026-12-01
+
+- November 2026 maintenance release (2026-12-01): documentation only, no code changes. Last code commit: 2026-11-03.
+- Security: full-history secret scan (gitleaks) found no live secrets; Dependabot alerts and security-update pull requests are now on.
+- Backup: full mirror of the repository verified on 2026-11-30.
+
 ## [2026.10] - 2026-10-12
 
 - fable5-prompt-packs is a content-only public repo holding 10 niche 'Fable 5 prompts' lead-magnet PDFs, one folder per audience (accountants, agency owners, coaches, creators, ecom, HR ops, local biz, real estate, recruiters, video editors).
